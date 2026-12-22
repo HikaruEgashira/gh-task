@@ -78,4 +78,4 @@ gh attestation verify $(which gh-task) --repo HikaruEgashira/gh-task
 
 ## License
 
-[MIT](LICENSE)
+MIT
