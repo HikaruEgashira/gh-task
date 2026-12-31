@@ -68,6 +68,11 @@ ID comments (`<!-- id:N -->`) are managed automatically — hand-edited files wi
 zig build -Doptimize=ReleaseSafe
 ```
 
+## Pull request checks
+
+The [CI workflow](.github/workflows/ci.yml) runs the `build` job on every pull request.
+It builds the ReleaseSafe binary, runs Zig and Python tests, and validates action pins and workflow YAML.
+
 ## Verify release integrity
 
 All release binaries include [SLSA provenance attestations](https://slsa.dev/):
